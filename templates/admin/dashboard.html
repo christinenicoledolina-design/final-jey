@@ -1,0 +1,374 @@
+{% extends "base.html" %}
+{% block title %}Admin Panel{% endblock %}
+
+{% block content %}
+<div class="admin-panel-wrap">
+
+  <div class="admin-page-header">
+    <div class="admin-breadcrumb">ADMINISTRATION</div>
+    <h1 class="admin-page-title">ADMIN PANEL</h1>
+  </div>
+
+  <!-- Tab bar -->
+  <div class="admin-tabs">
+    <button class="admin-tab active" id="tab-overview" onclick="showTab('overview')">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      Overview
+    </button>
+    <button class="admin-tab" id="tab-components" onclick="showTab('components')">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+      Components
+    </button>
+    <button class="admin-tab" id="tab-users" onclick="showTab('users')">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      Users
+    </button>
+  </div>
+
+  <!-- Overview Tab -->
+  <div id="pane-overview" class="admin-pane">
+
+    <!-- Top 3 stat cards -->
+    <div class="admin-overview-cards">
+      <div class="admin-ov-card">
+        <div class="aoc-icon aoc-purple">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <div class="aoc-label">COMPONENTS</div>
+        <div class="aoc-value">{{ stats.components }}</div>
+      </div>
+      <div class="admin-ov-card">
+        <div class="aoc-icon aoc-green">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        </div>
+        <div class="aoc-label">BUILDS CREATED</div>
+        <div class="aoc-value">{{ stats.builds }}</div>
+      </div>
+      <div class="admin-ov-card">
+        <div class="aoc-icon aoc-blue">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="aoc-label">BUILDERS</div>
+        <div class="aoc-value">{{ stats.users }}</div>
+      </div>
+    </div>
+
+    <!-- Components by category — fixed with real counts -->
+    <div class="admin-section-label">COMPONENTS BY CATEGORY</div>
+    <div class="admin-cat-grid">
+      {% set cat_data = [
+        ("CPU",         "cpu",         "#a78bfa"),
+        ("Motherboard", "motherboard", "#78bffa"),
+        ("GPU",         "gpu",         "#60a5fa"),
+        ("RAM",         "ram",         "#6ee7b7"),
+        ("Storage",     "storage",     "#fbbf24"),
+        ("PSU",         "psu",         "#f472b6"),
+        ("Cooling",     "cooling",     "#67e8f9"),
+        ("Case",        "case",        "#c4b5fd")
+      ] %}
+      {% set max_count = stats.components if stats.components > 0 else 1 %}
+      {% for label, cls, color in cat_data %}
+        {% set count = stats.get('by_category', {}).get(label, 0) %}
+        {% set pct = [(count / max_count * 100), 8] | max %}
+      <div class="admin-cat-card">
+        <div class="acc-label" style="color:{{ color }};">{{ label | upper }}</div>
+        <div class="acc-value" style="color:#ffffff;">{{ count }}</div>
+        <div class="acc-bar"><div class="acc-bar-fill cat-{{ cls }}" style="width:{{ pct }}%"></div></div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="admin-section-label">QUICK ACTIONS</div>
+    <div class="admin-quick-actions">
+      <button onclick="showTab('components'); document.getElementById('add-modal').classList.remove('hidden')" class="btn btn-primary">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Add Component
+      </button>
+      <button onclick="showTab('components')" class="btn btn-ghost">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        Manage Components
+      </button>
+      <button onclick="showTab('users')" class="btn btn-ghost">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+        Manage Users
+      </button>
+    </div>
+
+  </div><!-- /pane-overview -->
+
+  <!-- Components Tab -->
+  <div id="pane-components" class="admin-pane" style="display:none;">
+
+    <div class="admin-comp-toolbar">
+      <button onclick="document.getElementById('add-modal').classList.remove('hidden')" class="btn btn-primary">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Add Component
+      </button>
+      <div class="admin-comp-cats">
+        <button class="filter-pill active" onclick="filterAdminCat('ALL',this)">ALL</button>
+        {% for cat in ["CPU","MOTHERBOARD","GPU","RAM","STORAGE","PSU","COOLING","CASE"] %}
+        <button class="filter-pill" onclick="filterAdminCat('{{ cat }}',this)">{{ cat }}</button>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="admin-table-wrap">
+      <table class="admin-comp-table">
+        <thead>
+          <tr>
+            <th>IMAGE</th><th>NAME</th><th>BRAND</th><th>CATEGORY</th><th>PRICE</th><th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for c in components %}
+          <tr data-cat="{{ c.category | upper }}" id="comp-row-{{ c.id }}">
+            <td><div class="act-img cat-{{ c.category | lower }}">{{ c.category | upper }}</div></td>
+            <td class="act-name">{{ c.name }}</td>
+            <td class="act-brand">{{ c.brand }}</td>
+            <td><span class="act-cat-badge cat-{{ c.category | lower }}">{{ c.category | upper }}</span></td>
+            <td class="act-price">&#8369;{{ '{:,.0f}'.format(c.price) }}</td>
+            <td class="act-actions">
+              <button onclick="openEditPanel({{ c.id }}, '{{ c.name|e }}', '{{ c.brand|e }}', '{{ c.category }}', {{ c.price }}, '{{ (c.specs or '')|e }}')" class="act-btn act-edit" title="Edit">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              </button>
+              <form method="POST" action="{{ url_for('admin.delete_component', cid=c.id) }}" style="display:inline;" onsubmit="return confirm('Delete {{ c.name }}?')">
+                <button class="act-btn act-delete" title="Delete">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+                </button>
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Inline edit panel -->
+    <div id="edit-panel" class="admin-edit-panel" style="display:none;">
+      <div class="aep-tabs">
+        <button class="aep-tab active" onclick="switchAepTab('details',this)">DETAILS</button>
+        <button class="aep-tab" onclick="switchAepTab('links',this)">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          SHOP LINKS
+        </button>
+        <button class="aep-close" onclick="closeEditPanel()">✕</button>
+      </div>
+      <div class="aep-body">
+        <div id="aep-details-section">
+          <div class="aep-section-label">EDIT COMPONENT</div>
+          <form id="edit-form" method="POST" class="aep-form">
+            <div class="aep-row">
+              <div class="aep-field"><label>NAME *</label><input id="ep-name" name="name" required class="aep-input"/></div>
+              <div class="aep-field"><label>BRAND *</label><input id="ep-brand" name="brand" required class="aep-input"/></div>
+            </div>
+            <div class="aep-row">
+              <div class="aep-field">
+                <label>CATEGORY *</label>
+                <select id="ep-category" name="category" class="aep-input">
+                  {% for cat in ["CPU","GPU","RAM","Storage","Motherboard","PSU","Cooling","Case"] %}<option>{{ cat }}</option>{% endfor %}
+                </select>
+              </div>
+              <div class="aep-field"><label>PRICE (₱) *</label><input id="ep-price" name="price" type="number" required class="aep-input"/></div>
+            </div>
+            <div class="aep-field"><label>SPECIFICATIONS</label><textarea id="ep-specs" name="specs" rows="2" class="aep-input aep-textarea"></textarea></div>
+            <div class="aep-btns">
+              <button type="submit" class="btn btn-primary">
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Save Changes
+              </button>
+              <button type="button" onclick="closeEditPanel()" class="btn btn-ghost">Cancel</button>
+            </div>
+          </form>
+        </div>
+        <div id="aep-links-section" style="display:none;">
+          <div class="aep-section-label">SHOP LINKS</div>
+          <div id="aep-links-list" style="max-height:200px;overflow-y:auto;"></div>
+          <div style="border-top:1px solid rgba(255,255,255,.08);padding-top:14px;">
+            <p class="aep-section-label" style="margin-bottom:10px;">ADD NEW LINK</p>
+            <div class="aep-row">
+              <div class="aep-field"><label>STORE NAME</label><input id="aep-store-name" placeholder="e.g. Shopee, Lazada" class="aep-input"/></div>
+              <div class="aep-field"><label>PRICE (₱)</label><input id="aep-link-price" type="number" placeholder="Price" class="aep-input"/></div>
+            </div>
+            <div class="aep-field"><label>URL</label><input id="aep-link-url" placeholder="https://..." class="aep-input"/></div>
+            <div class="aep-btns"><button onclick="aepAddLink()" class="btn btn-primary">+ Add Link</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /pane-components -->
+
+  <!-- Users Tab -->
+  <div id="pane-users" class="admin-pane" style="display:none;">
+    <div class="admin-section-label">ALL USERS ({{ users | length }})</div>
+    <div class="admin-table-wrap">
+      <table class="admin-comp-table">
+        <thead>
+          <tr><th>ID</th><th>USERNAME</th><th>EMAIL</th><th>ROLE</th><th>JOINED</th><th>ACTIONS</th></tr>
+        </thead>
+        <tbody>
+          {% for u in users %}
+          <tr id="user-row-{{ u.id }}">
+            <td class="act-brand">#{{ u.id }}</td>
+            <td class="act-name">{{ u.username }}</td>
+            <td class="act-brand">{{ u.email }}</td>
+            <td><span class="act-cat-badge {{ 'cat-cpu' if u.is_admin else '' }}" id="role-badge-{{ u.id }}">{{ 'ADMIN' if u.is_admin else 'USER' }}</span></td>
+            <td class="act-brand">{{ u.created_at.strftime('%b %d, %Y') }}</td>
+            <td class="act-actions">
+              {% if not u.is_admin or session.get('user_id') != u.id %}
+              <button onclick="toggleAdmin({{ u.id }})" class="act-btn act-edit" title="Toggle Admin">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </button>
+              {% endif %}
+              {% if session.get('user_id') != u.id %}
+              <button onclick="deleteUser({{ u.id }}, '{{ u.username }}')" class="act-btn act-delete" title="Delete User">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+              </button>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div><!-- /admin-panel-wrap -->
+
+<!-- Add Modal -->
+<div id="add-modal" class="admin-modal-bg hidden">
+  <div class="admin-modal">
+    <h2 class="admin-modal-title">Add Component</h2>
+    <form method="POST" action="{{ url_for('admin.add_component') }}" class="aep-form">
+      <div class="aep-row">
+        <div class="aep-field"><label>NAME *</label><input name="name" required class="aep-input"/></div>
+        <div class="aep-field"><label>BRAND *</label><input name="brand" required class="aep-input"/></div>
+      </div>
+      <div class="aep-row">
+        <div class="aep-field">
+          <label>CATEGORY *</label>
+          <select name="category" required class="aep-input">
+            {% for cat in ["CPU","GPU","RAM","Storage","Motherboard","PSU","Cooling","Case"] %}<option>{{ cat }}</option>{% endfor %}
+          </select>
+        </div>
+        <div class="aep-field"><label>PRICE (₱) *</label><input name="price" type="number" required class="aep-input"/></div>
+      </div>
+      <div class="aep-field"><label>SPECIFICATIONS</label><textarea name="specs" rows="2" class="aep-input aep-textarea"></textarea></div>
+      <div class="aep-btns">
+        <button type="submit" class="btn btn-primary">Add Component</button>
+        <button type="button" onclick="document.getElementById('add-modal').classList.add('hidden')" class="btn btn-ghost">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+var _editingCompId = null;
+function showTab(name) {
+  ['overview','components','users'].forEach(t => {
+    document.getElementById('pane-'+t).style.display = t===name ? '' : 'none';
+    document.getElementById('tab-'+t).classList.toggle('active', t===name);
+  });
+}
+function openEditPanel(id, name, brand, cat, price, specs) {
+  _editingCompId = id;
+  document.getElementById('ep-name').value  = name;
+  document.getElementById('ep-brand').value = brand;
+  document.getElementById('ep-category').value = cat;
+  document.getElementById('ep-price').value = price;
+  document.getElementById('ep-specs').value = specs;
+  document.getElementById('edit-form').action = '/admin/components/edit/'+id;
+  const row = document.getElementById('comp-row-' + id);
+  const panel = document.getElementById('edit-panel');
+  if (row) {
+    const tbody = row.closest('tbody');
+    const existingWrapper = tbody.querySelector('.edit-panel-row');
+    if (existingWrapper) existingWrapper.remove();
+    const tr = document.createElement('tr');
+    tr.className = 'edit-panel-row';
+    const td = document.createElement('td');
+    td.colSpan = 6; td.style.padding = '0';
+    td.appendChild(panel); tr.appendChild(td);
+    row.parentNode.insertBefore(tr, row);
+  }
+  switchAepTab('details', document.querySelector('.aep-tab.active') || document.querySelectorAll('.aep-tab')[0]);
+  panel.style.display = '';
+}
+function closeEditPanel() {
+  document.getElementById('edit-panel').style.display = 'none';
+  const existingWrapper = document.querySelector('.edit-panel-row');
+  if (existingWrapper) existingWrapper.remove();
+  document.getElementById('pane-components').appendChild(document.getElementById('edit-panel'));
+}
+function switchAepTab(tab, btn) {
+  document.querySelectorAll('.aep-tab').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.getElementById('aep-details-section').style.display = tab === 'details' ? '' : 'none';
+  document.getElementById('aep-links-section').style.display = tab === 'links' ? '' : 'none';
+  if (tab === 'links' && _editingCompId) loadAepLinks(_editingCompId);
+}
+function loadAepLinks(cid) {
+  const list = document.getElementById('aep-links-list');
+  list.innerHTML = '<p style="color:rgba(255,255,255,.4);font-size:13px;">Loading…</p>';
+  fetch('/admin/components/'+cid+'/links')
+    .then(r=>r.json())
+    .then(data => {
+      if (!data.links || !data.links.length) { list.innerHTML = '<p style="color:rgba(255,255,255,.4);font-size:13px;">No links yet.</p>'; return; }
+      list.innerHTML = data.links.map(l => `
+        <div id="aep-link-${l.id}" style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(255,255,255,.04);border-radius:10px;border:1px solid rgba(255,255,255,.07);margin-bottom:6px;">
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:13px;font-weight:700;color:#f0f0ff;">${l.store_name}</div>
+            <a href="${l.url}" target="_blank" style="font-size:11px;color:#60a5fa;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:280px;">${l.url}</a>
+            <div style="font-size:12px;color:#6ee7b7;font-weight:700;">₱${Number(l.price).toLocaleString()}</div>
+          </div>
+          <button onclick="aepDeleteLink(${l.id})" class="act-btn act-delete" title="Delete">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/></svg>
+          </button>
+        </div>`).join('');
+    });
+}
+function aepAddLink() {
+  const store = document.getElementById('aep-store-name').value.trim();
+  const url   = document.getElementById('aep-link-url').value.trim();
+  const price = document.getElementById('aep-link-price').value;
+  if (!store || !url || !price) { alert('Fill in all link fields.'); return; }
+  fetch('/admin/components/'+_editingCompId+'/links/add', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({store_name:store, url, price:parseFloat(price)})
+  }).then(r=>r.json()).then(data => {
+    if (data.error) { alert(data.error); return; }
+    document.getElementById('aep-store-name').value = '';
+    document.getElementById('aep-link-url').value = '';
+    document.getElementById('aep-link-price').value = '';
+    loadAepLinks(_editingCompId);
+  });
+}
+function aepDeleteLink(lid) {
+  if (!confirm('Delete this link?')) return;
+  fetch('/admin/links/'+lid+'/delete', {method:'POST'}).then(r=>r.json()).then(() => loadAepLinks(_editingCompId));
+}
+function filterAdminCat(cat, btn) {
+  document.querySelectorAll('.admin-comp-cats .filter-pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.admin-comp-table tbody tr:not(.edit-panel-row)').forEach(row => {
+    row.style.display = (cat==='ALL' || row.dataset.cat===cat) ? '' : 'none';
+  });
+}
+function deleteUser(uid, username) {
+  if (!confirm('Delete user "' + username + '"? This will also delete all their builds.')) return;
+  fetch('/admin/users/'+uid+'/delete', {method:'POST'})
+    .then(r=>r.json())
+    .then(data => { if (data.error) { alert(data.error); return; } document.getElementById('user-row-'+uid)?.remove(); });
+}
+function toggleAdmin(uid) {
+  fetch('/admin/users/'+uid+'/toggle-admin', {method:'POST'})
+    .then(r=>r.json())
+    .then(data => {
+      if (data.error) { alert(data.error); return; }
+      const badge = document.getElementById('role-badge-'+uid);
+      if (badge) { badge.textContent = data.is_admin ? 'ADMIN' : 'USER'; badge.className = 'act-cat-badge ' + (data.is_admin ? 'cat-cpu' : ''); }
+    });
+}
+</script>
+{% endblock %}

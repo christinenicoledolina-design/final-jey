@@ -1,0 +1,1076 @@
+[
+  {
+    "component_id": 1,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 7500
+  },
+  {
+    "component_id": 1,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 7800
+  },
+  {
+    "component_id": 1,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 8000
+  },
+  {
+    "component_id": 1,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 7600
+  },
+  {
+    "component_id": 1,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 7700
+  },
+  {
+    "component_id": 2,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 8500
+  },
+  {
+    "component_id": 2,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 8800
+  },
+  {
+    "component_id": 2,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 9000
+  },
+  {
+    "component_id": 2,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 8600
+  },
+  {
+    "component_id": 2,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 8700
+  },
+  {
+    "component_id": 3,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 11000
+  },
+  {
+    "component_id": 3,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 11500
+  },
+  {
+    "component_id": 3,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 11800
+  },
+  {
+    "component_id": 3,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 11200
+  },
+  {
+    "component_id": 3,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 11300
+  },
+  {
+    "component_id": 4,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 6500
+  },
+  {
+    "component_id": 4,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 6800
+  },
+  {
+    "component_id": 4,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 7000
+  },
+  {
+    "component_id": 4,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 6600
+  },
+  {
+    "component_id": 4,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 6700
+  },
+  {
+    "component_id": 5,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 9000
+  },
+  {
+    "component_id": 5,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 9500
+  },
+  {
+    "component_id": 5,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 9800
+  },
+  {
+    "component_id": 5,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 9200
+  },
+  {
+    "component_id": 5,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 9300
+  },
+  {
+    "component_id": 6,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 10500
+  },
+  {
+    "component_id": 6,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 11000
+  },
+  {
+    "component_id": 6,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 11300
+  },
+  {
+    "component_id": 6,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 10700
+  },
+  {
+    "component_id": 6,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 10800
+  },
+  {
+    "component_id": 7,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 9500
+  },
+  {
+    "component_id": 7,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 9800
+  },
+  {
+    "component_id": 7,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 10200
+  },
+  {
+    "component_id": 7,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 9600
+  },
+  {
+    "component_id": 7,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 9700
+  },
+  {
+    "component_id": 8,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 13000
+  },
+  {
+    "component_id": 8,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 13500
+  },
+  {
+    "component_id": 8,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 14000
+  },
+  {
+    "component_id": 8,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 13200
+  },
+  {
+    "component_id": 8,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 13300
+  },
+  {
+    "component_id": 9,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 14000
+  },
+  {
+    "component_id": 9,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 14500
+  },
+  {
+    "component_id": 9,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 15000
+  },
+  {
+    "component_id": 9,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 14200
+  },
+  {
+    "component_id": 9,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 14300
+  },
+  {
+    "component_id": 10,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 17000
+  },
+  {
+    "component_id": 10,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 17500
+  },
+  {
+    "component_id": 10,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 18000
+  },
+  {
+    "component_id": 10,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 17200
+  },
+  {
+    "component_id": 10,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 17300
+  },
+  {
+    "component_id": 11,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 20000
+  },
+  {
+    "component_id": 11,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 20500
+  },
+  {
+    "component_id": 11,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 21000
+  },
+  {
+    "component_id": 11,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 20200
+  },
+  {
+    "component_id": 11,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 20300
+  },
+  {
+    "component_id": 12,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 32000
+  },
+  {
+    "component_id": 12,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 33000
+  },
+  {
+    "component_id": 12,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 34000
+  },
+  {
+    "component_id": 12,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 32500
+  },
+  {
+    "component_id": 12,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 32800
+  },
+  {
+    "component_id": 13,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 24000
+  },
+  {
+    "component_id": 13,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 24500
+  },
+  {
+    "component_id": 13,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 25000
+  },
+  {
+    "component_id": 13,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 24200
+  },
+  {
+    "component_id": 13,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 24300
+  },
+  {
+    "component_id": 14,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 1200
+  },
+  {
+    "component_id": 14,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 1250
+  },
+  {
+    "component_id": 14,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 1300
+  },
+  {
+    "component_id": 14,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 1220
+  },
+  {
+    "component_id": 15,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2100
+  },
+  {
+    "component_id": 15,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2200
+  },
+  {
+    "component_id": 15,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 2300
+  },
+  {
+    "component_id": 15,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2150
+  },
+  {
+    "component_id": 16,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 3800
+  },
+  {
+    "component_id": 16,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 3900
+  },
+  {
+    "component_id": 16,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4000
+  },
+  {
+    "component_id": 16,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 3850
+  },
+  {
+    "component_id": 17,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 4500
+  },
+  {
+    "component_id": 17,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4700
+  },
+  {
+    "component_id": 17,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4900
+  },
+  {
+    "component_id": 17,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 4600
+  },
+  {
+    "component_id": 18,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 4200
+  },
+  {
+    "component_id": 18,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4400
+  },
+  {
+    "component_id": 18,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4600
+  },
+  {
+    "component_id": 18,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 4300
+  },
+  {
+    "component_id": 19,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 7500
+  },
+  {
+    "component_id": 19,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 7800
+  },
+  {
+    "component_id": 19,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 8000
+  },
+  {
+    "component_id": 19,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 7600
+  },
+  {
+    "component_id": 20,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 3800
+  },
+  {
+    "component_id": 20,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4000
+  },
+  {
+    "component_id": 20,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4200
+  },
+  {
+    "component_id": 20,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 3900
+  },
+  {
+    "component_id": 20,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 3950
+  },
+  {
+    "component_id": 21,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 4200
+  },
+  {
+    "component_id": 21,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4500
+  },
+  {
+    "component_id": 21,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4700
+  },
+  {
+    "component_id": 21,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 4300
+  },
+  {
+    "component_id": 21,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 4350
+  },
+  {
+    "component_id": 22,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 5500
+  },
+  {
+    "component_id": 22,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 5800
+  },
+  {
+    "component_id": 22,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 6000
+  },
+  {
+    "component_id": 22,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 5600
+  },
+  {
+    "component_id": 22,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 5650
+  },
+  {
+    "component_id": 23,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 8500
+  },
+  {
+    "component_id": 23,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 8800
+  },
+  {
+    "component_id": 23,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 9000
+  },
+  {
+    "component_id": 23,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 8600
+  },
+  {
+    "component_id": 23,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 8700
+  },
+  {
+    "component_id": 24,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 4000
+  },
+  {
+    "component_id": 24,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4200
+  },
+  {
+    "component_id": 24,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4400
+  },
+  {
+    "component_id": 24,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 4100
+  },
+  {
+    "component_id": 24,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 4150
+  },
+  {
+    "component_id": 25,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 7200
+  },
+  {
+    "component_id": 25,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 7500
+  },
+  {
+    "component_id": 25,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 7800
+  },
+  {
+    "component_id": 25,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 7300
+  },
+  {
+    "component_id": 25,
+    "store_name": "DynaQuest PC",
+    "url": "https://dynaquestpc.com",
+    "price": 7400
+  },
+  {
+    "component_id": 26,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2800
+  },
+  {
+    "component_id": 26,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2900
+  },
+  {
+    "component_id": 26,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3000
+  },
+  {
+    "component_id": 26,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2850
+  },
+  {
+    "component_id": 27,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 3500
+  },
+  {
+    "component_id": 27,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 3700
+  },
+  {
+    "component_id": 27,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3900
+  },
+  {
+    "component_id": 27,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 3600
+  },
+  {
+    "component_id": 28,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 4200
+  },
+  {
+    "component_id": 28,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 4400
+  },
+  {
+    "component_id": 28,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 4600
+  },
+  {
+    "component_id": 28,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 4300
+  },
+  {
+    "component_id": 29,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 5500
+  },
+  {
+    "component_id": 29,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 5800
+  },
+  {
+    "component_id": 29,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 6000
+  },
+  {
+    "component_id": 29,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 5600
+  },
+  {
+    "component_id": 30,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 1200
+  },
+  {
+    "component_id": 30,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 1250
+  },
+  {
+    "component_id": 30,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 1300
+  },
+  {
+    "component_id": 30,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 1220
+  },
+  {
+    "component_id": 31,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 1800
+  },
+  {
+    "component_id": 31,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 1900
+  },
+  {
+    "component_id": 31,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 2000
+  },
+  {
+    "component_id": 31,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 1850
+  },
+  {
+    "component_id": 32,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2200
+  },
+  {
+    "component_id": 32,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2300
+  },
+  {
+    "component_id": 32,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 2400
+  },
+  {
+    "component_id": 32,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2250
+  },
+  {
+    "component_id": 33,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 3500
+  },
+  {
+    "component_id": 33,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 3700
+  },
+  {
+    "component_id": 33,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3900
+  },
+  {
+    "component_id": 33,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 3600
+  },
+  {
+    "component_id": 35,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 1500
+  },
+  {
+    "component_id": 35,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 1600
+  },
+  {
+    "component_id": 35,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 1700
+  },
+  {
+    "component_id": 35,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 1550
+  },
+  {
+    "component_id": 36,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2800
+  },
+  {
+    "component_id": 36,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2900
+  },
+  {
+    "component_id": 36,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3000
+  },
+  {
+    "component_id": 36,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2850
+  },
+  {
+    "component_id": 37,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 3500
+  },
+  {
+    "component_id": 37,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 3700
+  },
+  {
+    "component_id": 37,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3900
+  },
+  {
+    "component_id": 37,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 3600
+  },
+  {
+    "component_id": 38,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 5800
+  },
+  {
+    "component_id": 38,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 6000
+  },
+  {
+    "component_id": 38,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 6200
+  },
+  {
+    "component_id": 38,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 5900
+  },
+  {
+    "component_id": 39,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 1800
+  },
+  {
+    "component_id": 39,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 1900
+  },
+  {
+    "component_id": 39,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 2000
+  },
+  {
+    "component_id": 39,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 1850
+  },
+  {
+    "component_id": 40,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2200
+  },
+  {
+    "component_id": 40,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2300
+  },
+  {
+    "component_id": 40,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 2400
+  },
+  {
+    "component_id": 40,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2250
+  },
+  {
+    "component_id": 41,
+    "store_name": "Shopee",
+    "url": "https://shopee.ph",
+    "price": 2800
+  },
+  {
+    "component_id": 41,
+    "store_name": "Lazada",
+    "url": "https://lazada.com.ph",
+    "price": 2900
+  },
+  {
+    "component_id": 41,
+    "store_name": "PC Express",
+    "url": "https://pcx.com.ph",
+    "price": 3000
+  },
+  {
+    "component_id": 41,
+    "store_name": "EasyPC",
+    "url": "https://easypc.com.ph",
+    "price": 2850
+  }
+]

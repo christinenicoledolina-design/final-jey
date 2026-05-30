@@ -1,0 +1,330 @@
+[
+  {
+    "id": 1,
+    "name": "Ryzen 5 5600G",
+    "brand": "AMD",
+    "category": "CPU",
+    "price": 7500,
+    "specs": "6 cores / 12 threads, 4.4GHz boost, Vega 7 iGPU"
+  },
+  {
+    "id": 2,
+    "name": "Ryzen 5 5600",
+    "brand": "AMD",
+    "category": "CPU",
+    "price": 8500,
+    "specs": "6 cores / 12 threads, 4.4GHz boost"
+  },
+  {
+    "id": 3,
+    "name": "Ryzen 7 5700X",
+    "brand": "AMD",
+    "category": "CPU",
+    "price": 11000,
+    "specs": "8 cores / 16 threads, 4.6GHz boost"
+  },
+  {
+    "id": 4,
+    "name": "Intel i3-12100F",
+    "brand": "Intel",
+    "category": "CPU",
+    "price": 6500,
+    "specs": "4 cores / 8 threads, 4.3GHz boost, LGA1700"
+  },
+  {
+    "id": 5,
+    "name": "Intel i5-12400F",
+    "brand": "Intel",
+    "category": "CPU",
+    "price": 9000,
+    "specs": "6 cores / 12 threads, 4.4GHz boost, LGA1700"
+  },
+  {
+    "id": 6,
+    "name": "Intel i5-13400F",
+    "brand": "Intel",
+    "category": "CPU",
+    "price": 10500,
+    "specs": "10 cores / 16 threads, 4.6GHz boost, LGA1700"
+  },
+  {
+    "id": 7,
+    "name": "GTX 1650",
+    "brand": "NVIDIA",
+    "category": "GPU",
+    "price": 9500,
+    "specs": "4GB GDDR6, 896 CUDA cores"
+  },
+  {
+    "id": 8,
+    "name": "GTX 1660 Super",
+    "brand": "NVIDIA",
+    "category": "GPU",
+    "price": 13000,
+    "specs": "6GB GDDR6, 1408 CUDA cores"
+  },
+  {
+    "id": 9,
+    "name": "RX 6600",
+    "brand": "AMD",
+    "category": "GPU",
+    "price": 14000,
+    "specs": "8GB GDDR6, 1792 stream processors"
+  },
+  {
+    "id": 10,
+    "name": "RTX 3060 12GB",
+    "brand": "NVIDIA",
+    "category": "GPU",
+    "price": 17000,
+    "specs": "12GB GDDR6, 3584 CUDA cores"
+  },
+  {
+    "id": 11,
+    "name": "RTX 4060",
+    "brand": "NVIDIA",
+    "category": "GPU",
+    "price": 20000,
+    "specs": "8GB GDDR6, 3072 CUDA cores, DLSS 3"
+  },
+  {
+    "id": 12,
+    "name": "RTX 4070",
+    "brand": "NVIDIA",
+    "category": "GPU",
+    "price": 32000,
+    "specs": "12GB GDDR6X, 5888 CUDA cores, DLSS 3"
+  },
+  {
+    "id": 13,
+    "name": "RX 7700 XT",
+    "brand": "AMD",
+    "category": "GPU",
+    "price": 24000,
+    "specs": "12GB GDDR6, 3456 stream processors"
+  },
+  {
+    "id": 14,
+    "name": "8GB DDR4 3200MHz",
+    "brand": "Kingston",
+    "category": "RAM",
+    "price": 1200,
+    "specs": "8GB Single, DDR4-3200, CL22"
+  },
+  {
+    "id": 15,
+    "name": "16GB DDR4 3200MHz",
+    "brand": "Kingston",
+    "category": "RAM",
+    "price": 2100,
+    "specs": "2x8GB Dual Channel, DDR4-3200, CL22"
+  },
+  {
+    "id": 16,
+    "name": "32GB DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "RAM",
+    "price": 3800,
+    "specs": "2x16GB Dual Channel, DDR4-3200, CL16"
+  },
+  {
+    "id": 17,
+    "name": "32GB DDR4 3600MHz",
+    "brand": "G.Skill",
+    "category": "RAM",
+    "price": 4500,
+    "specs": "2x16GB Dual Channel, DDR4-3600, CL18"
+  },
+  {
+    "id": 18,
+    "name": "16GB DDR5 6000MHz",
+    "brand": "Corsair",
+    "category": "RAM",
+    "price": 4200,
+    "specs": "2x8GB Dual Channel, DDR5-6000, CL36"
+  },
+  {
+    "id": 19,
+    "name": "32GB DDR5 6000MHz",
+    "brand": "G.Skill",
+    "category": "RAM",
+    "price": 7500,
+    "specs": "2x16GB Dual Channel, DDR5-6000, CL36"
+  },
+  {
+    "id": 20,
+    "name": "Gigabyte A520M DS3H",
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "price": 3800,
+    "specs": "AM4, Micro-ATX, 2x DDR4, PCIe 3.0"
+  },
+  {
+    "id": 21,
+    "name": "MSI B450M Pro-VDH Max",
+    "brand": "MSI",
+    "category": "Motherboard",
+    "price": 4200,
+    "specs": "AM4, Micro-ATX, 4x DDR4, PCIe 3.0"
+  },
+  {
+    "id": 22,
+    "name": "Gigabyte B550M DS3H",
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "price": 5500,
+    "specs": "AM4, Micro-ATX, 4x DDR4, PCIe 4.0"
+  },
+  {
+    "id": 23,
+    "name": "MSI B550 Tomahawk",
+    "brand": "MSI",
+    "category": "Motherboard",
+    "price": 8500,
+    "specs": "AM4, ATX, 4x DDR4, PCIe 4.0, WiFi ready"
+  },
+  {
+    "id": 24,
+    "name": "Gigabyte H610M H",
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "price": 4000,
+    "specs": "LGA1700, Micro-ATX, 2x DDR4, PCIe 4.0"
+  },
+  {
+    "id": 25,
+    "name": "ASUS B760M-A WIFI",
+    "brand": "ASUS",
+    "category": "Motherboard",
+    "price": 7200,
+    "specs": "LGA1700, Micro-ATX, 4x DDR4/DDR5, WiFi 6"
+  },
+  {
+    "id": 26,
+    "name": "550W 80+ Bronze PSU",
+    "brand": "Corsair",
+    "category": "PSU",
+    "price": 2800,
+    "specs": "550W, 80+ Bronze, Non-modular"
+  },
+  {
+    "id": 27,
+    "name": "650W 80+ Bronze PSU",
+    "brand": "Seasonic",
+    "category": "PSU",
+    "price": 3500,
+    "specs": "650W, 80+ Bronze, Semi-modular"
+  },
+  {
+    "id": 28,
+    "name": "750W 80+ Bronze PSU",
+    "brand": "EVGA",
+    "category": "PSU",
+    "price": 4200,
+    "specs": "750W, 80+ Bronze, Fully modular"
+  },
+  {
+    "id": 29,
+    "name": "750W 80+ Gold PSU",
+    "brand": "Corsair",
+    "category": "PSU",
+    "price": 5500,
+    "specs": "750W, 80+ Gold, Fully modular"
+  },
+  {
+    "id": 30,
+    "name": "256GB SATA SSD",
+    "brand": "Kingston",
+    "category": "Storage",
+    "price": 1200,
+    "specs": "256GB, SATA III, 500MB/s read"
+  },
+  {
+    "id": 31,
+    "name": "500GB SATA SSD",
+    "brand": "Kingston",
+    "category": "Storage",
+    "price": 1800,
+    "specs": "500GB, SATA III, 550MB/s read"
+  },
+  {
+    "id": 32,
+    "name": "500GB NVMe SSD",
+    "brand": "WD",
+    "category": "Storage",
+    "price": 2200,
+    "specs": "500GB, PCIe 3.0 NVMe, 3500MB/s read"
+  },
+  {
+    "id": 33,
+    "name": "1TB NVMe SSD",
+    "brand": "Samsung",
+    "category": "Storage",
+    "price": 3500,
+    "specs": "1TB, PCIe 4.0 NVMe, 7000MB/s read"
+  },
+  {
+    "id": 34,
+    "name": "Stock Cooler",
+    "brand": "AMD/Intel",
+    "category": "Cooling",
+    "price": 0,
+    "specs": "Included with CPU, basic cooling"
+  },
+  {
+    "id": 35,
+    "name": "Deepcool AK400",
+    "brand": "Deepcool",
+    "category": "Cooling",
+    "price": 1500,
+    "specs": "120mm tower cooler, 4 heat pipes, TDP 220W"
+  },
+  {
+    "id": 36,
+    "name": "Cooler Master ML240L V2",
+    "brand": "Cooler Master",
+    "category": "Cooling",
+    "price": 2800,
+    "specs": "240mm AIO, ARGB fans, 150W TDP"
+  },
+  {
+    "id": 37,
+    "name": "Deepcool LE520",
+    "brand": "Deepcool",
+    "category": "Cooling",
+    "price": 3500,
+    "specs": "240mm AIO, ARGB, 250W TDP"
+  },
+  {
+    "id": 38,
+    "name": "Arctic Liquid Freezer II 360",
+    "brand": "Arctic",
+    "category": "Cooling",
+    "price": 5800,
+    "specs": "360mm AIO, 3x P12 fans, VRM cooling"
+  },
+  {
+    "id": 39,
+    "name": "Tecware Nexus Air M2",
+    "brand": "Tecware",
+    "category": "Case",
+    "price": 1800,
+    "specs": "Micro-ATX, Tempered Glass, 3 ARGB fans"
+  },
+  {
+    "id": 40,
+    "name": "Tecware Nexus Air",
+    "brand": "Tecware",
+    "category": "Case",
+    "price": 2200,
+    "specs": "ATX Mid-Tower, Tempered Glass, 3 ARGB fans"
+  },
+  {
+    "id": 41,
+    "name": "Montech Air 100 ARGB",
+    "brand": "Montech",
+    "category": "Case",
+    "price": 2800,
+    "specs": "ATX Mid-Tower, Mesh front, 3 ARGB fans"
+  }
+]
